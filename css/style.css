@@ -90,6 +90,7 @@ h3 {
 .section-lodging,
 .section-attraction {
   display: flex;
+  justify-content: space-evenly;
   margin: 20px auto;
 }
 .section-transport div,
