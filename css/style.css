@@ -1,5 +1,6 @@
 :root {
   --main-color: #b0d6fa;
+  /* --secondary-color: #0084ff; */
   --action-color: #00d625;
 }
 * {
@@ -45,6 +46,10 @@ header {
   display: flex;
   justify-content: space-evenly;
 }
+.header-logo {
+  text-decoration: none;
+  color: white;
+}
 
 /* BANNER */
 .banner {
@@ -66,7 +71,7 @@ header {
   border-radius: 8px;
   box-shadow: 0px 0px 8px rgb(0, 0, 0);
 }
-#banner-action button {
+#banner-action a {
   position: absolute;
   top: 73%;
   left: 60%;
@@ -77,12 +82,28 @@ header {
   border: 0px;
   font-weight: bold;
   color: white;
+  text-decoration: none;
   box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.5);
+}
+#banner-action a:hover {
+  background-color: #01a81d;
 }
 
 /* SECTIONS */
+section {
+  margin: 2px 4px;
+  padding: 2px;
+  border-radius: 5px;
+}
+section p {
+  text-align: left;
+  padding: 5px 10px;
+}
 h2,
-h3 {
+h3,
+.section-transport p,
+.section-attraction p,
+.section-lodging p {
   text-align: center;
   margin-bottom: 2px;
 }
@@ -101,11 +122,6 @@ h3 {
 .section-lodging div,
 .section-attraction div {
   margin: 2px 4px;
-  text-align: center;
-}
-.content-box {
-  padding: 2px;
-  border-radius: 2px;
 }
 .section-transport,
 .section-lodging,
@@ -128,6 +144,9 @@ h3 {
 }
 .section-contact p {
   font-size: 1.1em;
+}
+.sep-box:hover {
+  transform: scaleZ(1px);
 }
 
 /* FOOTER */
@@ -167,7 +186,7 @@ h3 {
   opacity: 0.7;
 }
 .foot-nav span {
-  color: rgba(255,255,255,0.7);
+  color: rgba(255, 255, 255, 0.7);
 }
 .social {
   display: flex;
@@ -180,7 +199,7 @@ h3 {
   justify-content: center;
   align-items: center;
   gap: 50px;
-  border-top: 1px solid rgba(255,255,255,0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   padding-top: 15px;
   font-size: 0.9em;
 }
