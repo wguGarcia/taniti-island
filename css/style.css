@@ -41,13 +41,9 @@ header {
   background-color: #333;
   color: white;
 }
-nav ul {
+.nav-bar {
   display: flex;
   justify-content: space-evenly;
-  font-weight: bold;
-}
-nav li {
-  list-style: none;
 }
 
 /* BANNER */
@@ -158,14 +154,16 @@ h3 {
 }
 .foot-nav a,
 .foot-links a,
-.social a {
+.social a,
+.nav-bar a {
   color: white;
   text-decoration: none;
   transition: opacity 0.3s;
 }
 .foot-nav a:hover,
 .foot-links a:hover,
-.social a:hover {
+.social a:hover,
+.nav-bar a:hover {
   opacity: 0.7;
 }
 .foot-nav span {
