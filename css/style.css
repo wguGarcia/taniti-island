@@ -99,7 +99,6 @@ h3 {
 .section-attraction {
   display: flex;
   justify-content: space-evenly;
-  justify-content: space-around;
   margin: 20px auto;
 }
 .section-transport div,
