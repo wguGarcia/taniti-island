@@ -73,7 +73,7 @@ header {
 }
 #banner-action a {
   position: absolute;
-  top: 73%;
+  top: 60%;
   left: 60%;
   width: fit-content;
   background-color: var(--action-color);
@@ -208,6 +208,63 @@ h3,
   gap: 10px;
 }
 
+/* GALLERY */
+.gallery-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.slider {
+  position: relative;
+  max-width: 650px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.slide {
+  display: none;
+  position: relative;
+}
+.slide.active {
+  display: block;
+}
+.slide img {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  display: block;
+}
+.caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+}
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  padding: 1rem;
+  cursor: pointer;
+  font-size: 1.25rem;
+}
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+.prev:hover,
+.next:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
 @media screen and (min-width: 768px) {
   body {
     font-size: 1.6em;
@@ -218,10 +275,19 @@ h3,
   #banner-action button {
     font-size: 1.5em;
   }
+  #banner-action a {
+    top: 65%;
+  }
+  .slide img {
+    height: 750px;
+  }
 }
 @media screen and (min-width: 1024px) {
   .banner-text {
     font-size: 3.5em;
+  }
+  #banner-action a {
+    top: 70%;
   }
 }
 @media screen and (min-width: 1440px) {
@@ -229,6 +295,6 @@ h3,
     font-size: 4.5em;
   }
   #banner-action button {
-    font-size: 2.5em;
+    font-size: 2em;
   }
 }
